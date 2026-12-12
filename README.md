@@ -2,7 +2,7 @@
 
 **[Русский ниже](#user-content-ru)**
 
-> **[Live demo & downloads on neoru-droid.github.io](https://neoru-droid.github.io/en/games/moon-sweepers/)**
+> **[Live demo & downloads on neoru-droid.com](https://neoru-droid.com/en/games/moon-sweepers/)**
 >
 > Free Day-0 releases: [GitHub Releases (.CT + Save)](https://github.com/neoru-droid/moon-sweepers-mod-ru/releases/latest) · [Boosty (7-day Early Access for in-game Mod Menu)](https://boosty.to/cd_tixo)
 
@@ -25,7 +25,7 @@ Reversible bilingual Cheat Engine table (`.CT`, +16 options), **Rich Start** sta
 <a id="user-content-ru"></a>
 ## Moon Sweepers - Таблица .CT, сохранение «Богатый старт» и Полевой журнал LSD (RU / EN)
 
-> **[Живое демо и файлы на neoru-droid.github.io](https://neoru-droid.github.io/games/moon-sweepers/)**
+> **[Живое демо и файлы на neoru-droid.com](https://neoru-droid.com/games/moon-sweepers/)**
 >
 > Бесплатные файлы Дня 0: [GitHub Releases (.CT + сейв)](https://github.com/neoru-droid/moon-sweepers-mod-ru/releases/latest) · [Boosty (ранний доступ 7 дней к мод-меню)](https://boosty.to/cd_tixo) · [Telegram (резерв)](https://t.me/neoru_droid)
 
