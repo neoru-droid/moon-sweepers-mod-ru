@@ -16,7 +16,7 @@ Interactive 5-tab **LSD Field Journal** in-game mod menu (`F1`, `version.dll`, v
   - **Windows:** extract `version.dll` next to `MoonSweepers.exe` and press `F1`. Remove `version.dll` to uninstall.
   - **Steam Deck / Linux:** run `install-steamdeck.sh` (or copy `version.dll`) and add `WINEDLLOVERRIDES="version=n,b" %command%` to Steam Launch Options.
 - **Bilingual Cheat Engine table (`.CT`, RU / EN, v1.0.3):** 16 reversible entries using runtime IL2CPP lookup (team balance & regions, infinite jetpack, built-in Pause Dev Menu unlock, robot vacuum fleet turbo, super brush One-Pass/width/reach) tested on Cheat Engine 7.4+ on an unmodified game. Unchecking any entry restores original state.
-- **Rich Start Save (`MoonSweepers-Save-RichStart-v1.0.zip`, Slot 2):** starts right on the lunar pad after the `LSD-01` contract with `$500,000` cash and `0` cleared sectors, leaving your main `slot-1` untouched. Press `Win+R`, open `%USERPROFILE%\AppData\LocalLow\DragDropGames\MoonSweepers\MoonSessions\`, and copy `slot-2` inside.
+- **Rich Start Save (`MoonSweepers-Save-RichStart-v1.0.zip`, Slot 2):** starts right on the lunar pad after the `LSD-01` contract with `$500,000` cash and `0` cleared sectors, leaving your main `slot-1` untouched. Press `Win+R`, open `%USERPROFILE%\AppData\LocalLow\DragDropGames\MoonSweepers\MoonSessions\` (create the folder if missing), and copy `slot-2` inside.
 
 ---
 
@@ -37,4 +37,4 @@ Interactive 5-tab **LSD Field Journal** in-game mod menu (`F1`, `version.dll`, v
   - **Windows:** распакуй `version.dll` рядом с `MoonSweepers.exe` и нажми `F1`. Для удаления убери `version.dll`.
   - **Steam Deck / Linux:** запусти `install-steamdeck.sh` (или скопируй `version.dll`) и добавь `WINEDLLOVERRIDES="version=n,b" %command%` в параметры запуска Steam.
 - **Таблица Cheat Engine (`.CT`, RU / EN, v1.0.3):** 16 обратимых пунктов с поиском адресов в рантайме (баланс команды и сектора, бесконечный джетпак, встроенное Dev-меню паузы, турбо роя роботов, супер-щётка One-Pass/ширина/дальность) для Cheat Engine 7.4+ без правки файлов игры.
-- **Сохранение «Богатый старт» (`MoonSweepers-Save-RichStart-v1.0.zip`, `slot-2`):** контракт `LSD-01` уже закрыт, на счету `$500,000`, вся Луна нетронута (`0` очищенных секторов), а твой основной `slot-1` остаётся на месте. Нажми `Win+R`, открой `%USERPROFILE%\AppData\LocalLow\DragDropGames\MoonSweepers\MoonSessions\` и скопируй туда папку `slot-2`.
+- **Сохранение «Богатый старт» (`MoonSweepers-Save-RichStart-v1.0.zip`, `slot-2`):** контракт `LSD-01` уже закрыт, на счету `$500,000`, вся Луна нетронута (`0` очищенных секторов), а твой основной `slot-1` остаётся на месте. Нажми `Win+R`, открой `%USERPROFILE%\AppData\LocalLow\DragDropGames\MoonSweepers\MoonSessions\` (создай папку, если её нет) и скопируй туда папку `slot-2`.
