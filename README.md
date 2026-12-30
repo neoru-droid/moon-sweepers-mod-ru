@@ -1,40 +1,43 @@
-# Moon Sweepers - Мод-меню «Полевой журнал LSD», .CT (+16) и сейв «Богатый старт» [EN / RU]
+# Moon Sweepers - Мод-меню [EN / RU]
 
-**[Русский ниже](#user-content-ru)**
+[Русский](#ru) · [English](#en) · [GitHub Releases](https://github.com/neoru-droid/moon-sweepers-mod-ru/releases/latest)
 
-> **[Live demo & downloads on neoru-droid.com](https://neoru-droid.com/en/games/moon-sweepers/)**
->
-> Free releases: [GitHub Releases (Mod Menu + .CT + Save)](https://github.com/neoru-droid/moon-sweepers-mod-ru/releases/latest) · [Boosty (updates & support)](https://boosty.to/cd_tixo)
+<a id="ru"></a>
+## Полевой журнал LSD 1.0.4
 
-![Moon Sweepers LSD Field Journal](docs/screenshots/cover_wide_en.png)
+Moon Sweepers 1.1.2 · Steam BuildID 27596448
 
-Interactive 5-tab **LSD Field Journal** in-game mod menu (`F1`, `version.dll`, v1.0.3), reversible bilingual Cheat Engine table (`.CT`, +16 options, v1.0.3), and **Rich Start** starter save (`Slot 2`, `$500,000`) for **Moon Sweepers** (Steam build `27529147`).
+В своём мире снова можно пополнять казну, когда в лобби нет других игроков. Снимки слота теперь сохраняются и восстанавливаются даже при длинных путях к файлам.
 
-### What Is Included (Free)
+### Установка
 
-- **In-Game Mod Menu (`MoonSweepers-ModMenu-v1.0.3.zip`, `version.dll`):** opens directly inside the game via `F1` (or `L3 + R3` on gamepad) as a spiral-bound field notebook with a live orbital lunar sector radar, 18m/45m orbital dust sweep, team treasury & `$0` shop, brush/suit/rover/robot vacuum fleet calibration, eternal lunar daylight, 3 custom teleport beacons with undo, rotating slot snapshots (safe main-menu restore), Smart Co-op Host Guard, and clean direct launch with Steam closed. Keeps `winhttp.dll` free for BepInEx.
-  - **Windows:** extract `version.dll` next to `MoonSweepers.exe` and press `F1`. Remove `version.dll` to uninstall.
-  - **Steam Deck / Linux:** run `install-steamdeck.sh` (or copy `version.dll`) and add `WINEDLLOVERRIDES="version=n,b" %command%` to Steam Launch Options.
-- **Bilingual Cheat Engine table (`.CT`, RU / EN, v1.0.3):** 16 reversible entries using runtime IL2CPP lookup (team balance & regions, infinite jetpack, built-in Pause Dev Menu unlock, robot vacuum fleet turbo, super brush One-Pass/width/reach) tested on Cheat Engine 7.4+ on an unmodified game. Unchecking any entry restores original state.
-- **Rich Start Save (`MoonSweepers-Save-RichStart-v1.0.zip`, Slot 2):** starts right on the lunar pad after the `LSD-01` contract with `$500,000` cash and `0` cleared sectors, leaving your main `slot-1` untouched. Press `Win+R`, open `%USERPROFILE%\AppData\LocalLow\DragDropGames\MoonSweepers\MoonSessions\` (create the folder if missing), and copy `slot-2` inside.
+1. Скачайте `MoonSweepers-ModMenu-v1.0.4.zip` и закройте игру. Сохраните копию прежней DLL мода вне папки игры.
+2. Скопируйте `version.dll` рядом с `MoonSweepers.exe`. Заменяйте только DLL этого мода.
+3. Загрузите свой мир без других игроков. Нажмите F1 или L3 + R3, откройте «Казну» и создайте снимок перед изменением баланса.
+4. Для удаления закройте игру и уберите DLL мода.
 
----
+На Steam Deck перед запуском install-steamdeck.sh перенесите старую DLL мода из папки игры. В параметрах запуска Steam укажите WINEDLLOVERRIDES="version=n,b" %command%.
 
-<a id="user-content-ru"></a>
-## Moon Sweepers - Мод-меню «Полевой журнал LSD», .CT (+16) и сейв «Богатый старт» [RU / EN]
+Для восстановления снимка сохраните игру, выйдите в главное меню, подождите три секунды и откройте «Казну» по F1. Выберите снимок, нажмите «Восстановить» и загрузите мир.
 
-> **[Живое демо и файлы на neoru-droid.com](https://neoru-droid.com/games/moon-sweepers/)**
->
-> Бесплатные файлы: [GitHub Releases (мод-меню + .CT + сейв)](https://github.com/neoru-droid/moon-sweepers-mod-ru/releases/latest) · [Boosty (обновления и поддержка)](https://boosty.to/cd_tixo) · [Telegram (резерв)](https://t.me/neoru_droid)
+Таблица Cheat Engine 1.0.3 и сохранение «Богатый старт» 1.0 не менялись. [Файлы игры](https://neoru-droid.com/games/moon-sweepers/)
 
-![Moon Sweepers Полевой журнал LSD](docs/screenshots/cover_wide.png)
+<a id="en"></a>
+## LSD Field Journal 1.0.4
 
-Внутриигровое мод-меню **«Полевой журнал LSD»** по `F1` (`version.dll`, v1.0.3), обратимая двуязычная таблица Cheat Engine (`.CT`, +16 функций, v1.0.3) и стартовое сохранение «Богатый старт» (`Слот 2`, `$500,000`) для **Moon Sweepers** (сборка Steam `27529147`).
+Tested on Moon Sweepers 1.1.2 (Steam BuildID 27596448).
 
-### Что входит (бесплатно)
+You can change the team balance again when you are alone in your own lobby. Slot snapshots now work with long file paths.
 
-- **Мод-меню «Полевой журнал LSD» (`MoonSweepers-ModMenu-v1.0.3.zip`, `version.dll`):** открывается прямо в игре по `F1` (или `L3 + R3` на геймпаде) как полевой блокнот на пружине с орбитальным гекс-радаром, зачисткой сектора (`18 м` / `45 м`), казной и бесплатной стройкой (`$0`), калибровкой щётки, роверов и роя роботов, вечным лунным днём, 3 маяками телепорта, резервными снимками слота (безопасный откат в главном меню), защитой гостевого коопа и чистым прямым запуском при выключенном Steam. Слот `winhttp.dll` остаётся свободным для BepInEx.
-  - **Windows:** распакуй `version.dll` рядом с `MoonSweepers.exe` и нажми `F1`. Для удаления убери `version.dll`.
-  - **Steam Deck / Linux:** запусти `install-steamdeck.sh` (или скопируй `version.dll`) и добавь `WINEDLLOVERRIDES="version=n,b" %command%` в параметры запуска Steam.
-- **Таблица Cheat Engine (`.CT`, RU / EN, v1.0.3):** 16 обратимых пунктов с поиском адресов в рантайме (баланс команды и сектора, бесконечный джетпак, встроенное Dev-меню паузы, турбо роя роботов, супер-щётка One-Pass/ширина/дальность) для Cheat Engine 7.4+ без правки файлов игры.
-- **Сохранение «Богатый старт» (`MoonSweepers-Save-RichStart-v1.0.zip`, `slot-2`):** контракт `LSD-01` уже закрыт, на счету `$500,000`, вся Луна нетронута (`0` очищенных секторов), а твой основной `slot-1` остаётся на месте. Нажми `Win+R`, открой `%USERPROFILE%\AppData\LocalLow\DragDropGames\MoonSweepers\MoonSessions\` (создай папку, если её нет) и скопируй туда папку `slot-2`.
+### Installation
+
+1. Download `MoonSweepers-ModMenu-v1.0.4.zip` and close the game. Back up your previous mod DLL outside the game folder.
+2. Copy `version.dll` next to `MoonSweepers.exe`. Only replace the previous DLL from this mod.
+3. Load your world without other players. Press F1 or L3 + R3, open Bank and take a snapshot before editing the balance.
+4. To uninstall, close the game and remove the mod DLL.
+
+On Steam Deck, move the previous mod DLL out of the game folder before running install-steamdeck.sh. Set Steam Launch Options to WINEDLLOVERRIDES="version=n,b" %command%.
+
+To restore a snapshot, save and leave the world, wait three seconds in the main menu, then press F1 and select Bank. Restore the snapshot and load your world.
+
+The Cheat Engine table (1.0.3) and Rich Start save (1.0) are unchanged. [Game files](https://neoru-droid.com/en/games/moon-sweepers/)
